@@ -9,7 +9,7 @@
 1. Overview
 
 ## AWS
-- [create-dns-record](../../blob/master/modules/aws/create-dns-record/README.md)
+- [create-dns-record](../blob/master/modules/aws/create-dns-record/README.md)
 - [create-hosted-zone](../../blob/master/modules/aws/create-hosted-zone/README.md)
 - [create-vpc](../../blob/master/modules/aws/create-vpc/README.md)
 - [dns-c2](../../blob/master/modules/aws/dns-c2/README.md)
