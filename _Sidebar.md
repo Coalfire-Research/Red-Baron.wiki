@@ -9,7 +9,7 @@
 1. Overview
 
 ## AWS
-- [create-dns-record](modules/aws/create-dns-record)
+- create-dns-record
 - create-hosted-zone
 - create-vpc
 - dns-c2
