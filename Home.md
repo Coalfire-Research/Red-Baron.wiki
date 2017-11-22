@@ -1,1 +1,3 @@
-Welcome to the pentest-red-baron wiki!
+# Red Baron
+
+Red Baron is a set of modules and custom/third-party providers for Terraform which tries to automate creating resilient, disposible and agile infrastructure for Red Teams.
