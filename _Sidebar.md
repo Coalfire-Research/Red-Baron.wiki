@@ -3,7 +3,6 @@
 
 # Getting Started
 1. [Installation](Installation)
-2. Gotchas
 
 # Modules
 1. Overview
