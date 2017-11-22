@@ -2,7 +2,7 @@
 1. [Home](Home)
 
 # Getting Started
-1. Installation
+1. [Installation](Installation)
 2. Gotchas
 
 # Modules
