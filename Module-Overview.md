@@ -22,7 +22,7 @@ module "http_rdir" {
 
 All modules generate unique SSH keys for each instance and are outputted to the `./ssh_keys` directory once the resource has been successfully created.
 
-You're now ready to create your Red Team infrastructure! Once you've set the environment variables with the appropriate API keys (in our example you'd only need the Linode API key), you can run the following:
+You're now ready to create your Red Team infrastructure! Once you've [set the environment variables with the appropriate API keys](Installation) (in our example you'd only need the Linode API key), you can run the following:
 
 * `terraform init` ([Documentation](https://www.terraform.io/docs/commands/init.html))
 * `terraform plan` ([Documentation](https://www.terraform.io/docs/commands/plan.html))
