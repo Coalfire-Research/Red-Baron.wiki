@@ -28,5 +28,5 @@ You're now ready to create your Red Team infrastructure! Once you've set the env
 * `terraform plan` ([Documentation](https://www.terraform.io/docs/commands/plan.html))
 
 Finally let's create our infrastructure and watch all the magic happen automatically:
-* `terraform apply` ([Documentation](https://www.terraform.io/docs/commands/apply.html)
+* `terraform apply` ([Documentation](https://www.terraform.io/docs/commands/apply.html))
 
