@@ -1,5 +1,5 @@
 # Overview
-1. [Home](../Home)
+1. [Home](Home)
 
 # Getting Started
 1. Installation
