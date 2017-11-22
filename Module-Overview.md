@@ -4,8 +4,7 @@ Each Red Barron module configures a defined resource and abstracts most of the c
 
 Let's take a look at an extremely simple example (this was taken from the [basic_http_c2_linode.tf](../blob/master/examples/basic_http_c2_linode.tf) example config file):
 
-```
-
+```hcl
 module "http_c2" {
   source = "./modules/linode/http-c2"
 }
@@ -13,11 +12,11 @@ module "http_c2" {
 module "http_rdir" {
   source = "./modules/linode/http-rdir"
 
-  // 1 redirector ha. ha. ha... 2 redirectors ha. ha. ha... 3 redirectors ha. ha. ha..
-  //count = 4
   redirect_to = "${module.http_c2.ips}"
-
-  //regions = ["TX", "SG"]
 }
-
 ```
+
+1. We define the `http_c2` module and give it the source which in this case is the folder located at `./modules/linode/http-c2`. As the name entails, this module will create a HTTP C2 server in Linode. If you take a look at the [linode/http-c2](../blob/master/modules/linode/http-c2/README.md) module documentation you will see that it doesn't have any required arguments so we don't really need to specify anything else.
+
+2. We now want an HTTP redirector in order to obfuscate our C2 server. We define the `http_rdir` module and give it the appropriate module source location. Looking at the [linode/http-rdir](../blob/master/modules/linode/http-rdir/README.md) module docs we see the only required argument is a list of IPs to redirect HTTP traffic to. Luckily the output of the `http_c2` module gives us exactly that! All we now need to do is feed the output of the `http_c2` module to the `required_to` argument. This also creates an [implicit dependency](https://www.terraform.io/intro/getting-started/dependencies.html#implicit-and-explicit-dependencies) meaning that Terraform will first create the HTTP C2 *before* the HTTP redirector since we need it's IP.
+ 
