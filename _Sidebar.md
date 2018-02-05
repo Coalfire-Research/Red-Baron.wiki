@@ -3,7 +3,7 @@
 
 # Getting Started
 1. [Installation](Installation)
-2. [Quick Tutorial](Module-Overview)
+2. [Quick Tutorial](Quick-Tutorial)
 
 # Modules
 ## AWS
