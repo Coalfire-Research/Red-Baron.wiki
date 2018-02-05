@@ -3,10 +3,9 @@
 
 # Getting Started
 1. [Installation](Installation)
+2. [Quick Tutorial](Module-Overview)
 
 # Modules
-1. [Overview](Module-Overview)
-
 ## AWS
 - [create-dns-record](../blob/master/modules/aws/create-dns-record/README.md)
 - [create-hosted-zone](../blob/master/modules/aws/create-hosted-zone/README.md)
