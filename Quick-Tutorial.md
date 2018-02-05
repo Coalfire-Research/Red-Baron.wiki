@@ -1,4 +1,4 @@
-# Module Overview
+# Quick Tutorial
 
 Each Red Barron module configures a defined resource and abstracts most of the code necessary to configure the underlying Terraform [provider](https://www.terraform.io/docs/providers/index.html).
 
