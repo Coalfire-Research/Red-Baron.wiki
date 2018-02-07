@@ -4,7 +4,7 @@
 
 1. Clone the repository and `cd` into the directory:
 
-`#~ git clone https://github.com/coalfire/pentest-red-baron && cd pentest-red-baron`
+`#~ git clone https://github.com/Coalfire-Research/Red-Baron && cd Red-Baron`
 
 2. Create environment variables with the appropriate API Keys
 ```
