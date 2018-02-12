@@ -25,8 +25,7 @@
 - [phishing-server](../blob/master/modules/digitalocean/phishing-server/README.md)
 
 ## GoDaddy
-- [a-record](../blob/master/modules/godaddy/a-record/README.md)
-- [ns-record](../blob/master/modules/godaddy/ns-record/README.md)
+- [create-dns-record](../blob/master/modules/godaddy/create-dns-record/README.md)
 
 ## LetsEncrypt
 - [create-cert-dns](../blob/master/modules/letsencrypt/create-cert-dns/README.md)
