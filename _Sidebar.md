@@ -32,5 +32,12 @@
 - [http-rdir](../blob/master/modules/linode/http-rdir/README.md)
 - [phishing-server](../blob/master/modules/linode/phishing-server/README.md)
 
+## DigitalOcean
+- [dns-c2](../blob/master/modules/digitalocean/dns-c2/README.md)
+- [dns-rdir](../blob/master/modules/digitalocean/dns-rdir/README.md)
+- [http-c2](../blob/master/modules/digitalocean/http-c2/README.md)
+- [http-rdir](../blob/master/modules/digitalocean/http-rdir/README.md)
+- [phishing-server](../blob/master/modules/digitalocean/phishing-server/README.md)
+
 # Advanced Topics
 1. [Module Creation](Module-Creation)
