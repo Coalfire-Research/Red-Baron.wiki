@@ -27,6 +27,13 @@
 ## GoDaddy
 - [create-dns-record](../blob/master/modules/godaddy/create-dns-record/README.md)
 
+## Google Cloud Compute
+- [dns-c2](../blob/master/modules/google/dns-c2/README.md)
+- [dns-rdir](../blob/master/modules/google/dns-rdir/README.md)
+- [http-c2](../blob/master/modules/google/http-c2/README.md)
+- [http-rdir](../blob/master/modules/google/http-rdir/README.md)
+- [phishing-server](../blob/master/modules/google/phishing-server/README.md)
+
 ## LetsEncrypt
 - [create-cert-dns](../blob/master/modules/letsencrypt/create-cert-dns/README.md)
 - [create-cert-tls](../blob/master/modules/letsencrypt/create-cert-tls/README.md)
