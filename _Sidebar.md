@@ -36,7 +36,6 @@
 
 ## LetsEncrypt
 - [create-cert-dns](../blob/master/modules/letsencrypt/create-cert-dns/README.md)
-- [create-cert-tls](../blob/master/modules/letsencrypt/create-cert-tls/README.md)
 
 ## Linode
 - [dns-c2](../blob/master/modules/linode/dns-c2/README.md)
