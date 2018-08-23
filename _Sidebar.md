@@ -18,6 +18,7 @@
 - [phishing-server](../blob/master/modules/aws/phishing-server/README.md)
 
 ## DigitalOcean
+- [create-dns-record](../blob/master/modules/digitalocean/create-dns-record/README.md)
 - [dns-c2](../blob/master/modules/digitalocean/dns-c2/README.md)
 - [dns-rdir](../blob/master/modules/digitalocean/dns-rdir/README.md)
 - [http-c2](../blob/master/modules/digitalocean/http-c2/README.md)
